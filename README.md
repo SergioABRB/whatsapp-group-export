@@ -1,11 +1,12 @@
 # whatsapp-group-export
-JS script that obtains a full excel list of users in a WhatsApp community, so user that don't belong to any group in the community can be removed.
+A JavaScript script that generates a complete Excel spreadsheet containing a list of all users in a WhatsApp community. This allows you to identify and remove users who don't belong to any group within the community.
 
-1. Open WhatsApp Web on browser
-2. Open Inspect tab (Ctrl + Shift + I)
-3. Console tab
-4. Type "allow pasting" and press enter
-5. Copy and paste the JS code in the console tab and press enter
-6. Input Community alerts group number
-7. Input Community groups numbers
-8. An excel will be downloaded to your computer with a list of every phone number/user.
+Instructions:
+1. Open WhatsApp Web in your browser.
+2. Open the Developer Tools (Ctrl + Shift + I).
+3. Go to the **Console** tab.
+4. Type *allow pasting* and press Enter.
+5. Copy and paste the JavaScript code into the Console tab, then press Enter.
+6. Enter the community alerts group number.
+7. Enter the numbers of the groups within the community.
+8. An Excel file containing a list of all users and their phone numbers will be automatically downloaded to your computer.
